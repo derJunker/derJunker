@@ -29,6 +29,14 @@ I like to do fun projects i am passionate about :)
     <img alt="Zoodle link" src="buttons/zoodle-light.svg" height="50">
   </picture>
 </a>
+
+<a href="https://poker-passau.de" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="buttons/all-inn-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="buttons/all-inn-light.svg">
+    <img alt="Poker All-Inn Link" src="buttons/all-inn-light.svg" height="50">
+  </picture>
+</a>
 </p>
 
 ## Support me
